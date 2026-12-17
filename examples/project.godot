@@ -8,12 +8,24 @@
 
 config_version=5
 
+[GodotJS]
+
+runtime/core/camel_case_bindings_enabled=true
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="FairyGUI-Godot-Examples"
-run/main_scene="res://gd/Scenes/MainMenu.tscn"
-config/features=PackedStringArray("4.5", "GL Compatibility")
+run/main_scene="res://ts/Scenes/MainMenu.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+MiniGameSDK="*uid://00ot6ntvlo4j"
 
 [dotnet]
 
@@ -23,6 +35,6 @@ project/assembly_name="FairyGUI.Godot.Examples"
 
 enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg")
 
-[GodotJS/runtime/core]
+[rendering]
 
-camel_case_bindings_enabled=true
+textures/vram_compression/import_etc2_astc=true

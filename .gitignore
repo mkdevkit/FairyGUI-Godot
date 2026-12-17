@@ -5,3 +5,4 @@
 .sconsign.dblite
 build/
 __pycache__/
+*.uid
